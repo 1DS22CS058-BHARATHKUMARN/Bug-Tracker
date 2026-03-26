@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 10px;
+}
+
+.page-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  padding: 24px;
+  margin-left: 240px;
+  margin-top: 60px;
+}
+
+/* ─── Responsive ─────────────────────────────────────── */
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  /* Hide sidebar on mobile */
+  .app-sidebar {
+    display: none;
+  }
+
+  /* Navbar brand text smaller */
+  .navbar-brand-text {
+    font-size: 1.1rem;
+  }
+
+  /* Stack user info on mobile */
+  .user-info {
+    display: none;
+  }
+
+  /* Logout text hidden on mobile, show icon only */
+  .logout-text {
+    display: none;
+  }
+
+  /* Page titles */
+  .page-title {
+    font-size: 1.2rem;
+  }
+
+  /* Cards go full width */
+  .stats-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Tables scroll horizontally */
+  .table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Forms full width */
+  .form-card {
+    padding: 20px 16px;
+  }
+
+  /* Bug/Project detail grids */
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Notification page header stack */
+  .page-header {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-content {
+    padding: 12px;
+  }
+
+  .notification-card {
+    padding: 12px;
+  }
+
+  .error-boundary-box {
+    padding: 32px 20px;
+  }
+}
